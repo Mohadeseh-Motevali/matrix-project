@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "IranSans";
+  src: url(./assets/fonts//Woff/IRANSansXFaNum-Medium.woff) format("woff"), url(./assets//fonts/Woff2/IRANSansXFaNum-Medium.woff2) format("woff2")
+}
+
+body {
+  font-family: "IranSans";
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  direction: rtl;
+}
+#root{
+  height: 100%;
+}
+.box{
+  @apply bg-[#081229] min-h-[100%] h-fit  flex justify-center items-center p-3
+}
+.box >div{
+  @apply p-6  w-fit  min-h-7/12 bg-[#0e101c] border border-[#516391] hover:border-[#bf1650] flex flex-col items-center justify-evenly gap-3 text-white  rounded-xl
+}
+.box >div>h2{
+  @apply text-xl font-bold mb-4
+}
+input{
+  @apply border px-2 py-1 rounded
+}
